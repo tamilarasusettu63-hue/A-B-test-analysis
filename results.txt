@@ -1,0 +1,14 @@
+A/B TEST RESULTS
+         users  conversions  conv_rate  revenue  rev_per_user
+group                                                        
+control   5000          521     0.1042   480188       96.0376
+variant   5000          569     0.1138   506690      101.3380
+
+Difference in conversion rate: 0.96 percentage points
+Relative lift:                 9.2%
+95% CI for difference:         [-0.26, 2.18] percentage points
+z-statistic:                   1.540
+p-value (two-sided):           0.1235
+Significant at 5%?             NO
+Revenue per user: control Rs 96.04, variant Rs 101.34
+Users needed per group to confirm a 0.96 pp difference (80% power): about 16,524
